@@ -23,3 +23,6 @@ See [How to build](how-to-build.md).
 ## Discussion
 
 - Telegram: [@KernelSU](https://t.me/KernelSU)
+
+BOOT_OS_VERSION := 16
+BOOT_SECURITY_PATCH := 2025-07-05
